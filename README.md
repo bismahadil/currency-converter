@@ -1,0 +1,1 @@
+My first project using Java Script concepts alongside previously learned HTML and CSS. This is a very easy to use and simple currency converter that also uses an API to use the present currency rates and it's my first time working with API. I amde this while following a tutorial for help.
